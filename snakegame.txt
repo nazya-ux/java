@@ -1,0 +1,23 @@
+let snake;
+let food;
+let scl= 20;
+function setup() {
+  createCanvas(400, 400);
+  framerate(10);
+  snake= new Snake();
+  
+}
+
+function Snake(){
+this.x=0;
+this.y=0;
+this.xspeed= 1;
+this.yspeed= 0;
+this.total=0;
+this.tail=[];
+  pickloc();
+  
+  
+
+function draw() {
+  background(220);
